@@ -1,20 +1,223 @@
-*{
-    padding: 0;
-    margin: 0;
+:root {
+    --background: #FFFFFF;
+    --text: #173B2C;
+    --active: #197546;
 }
 
-/* .navbar{
-    background-color: #064938 ;
-} */
+.dark-mode {
+    --background: #0E2C20;
+    --text: #FFFFFF;
+    --active: #A6DFB5;
+}
 
+body {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+.navbar {
+    background-color: var(--background);
+    transition: 0.3s;
+}
+.navbar.scrolled {
+    background-color: rgba(166, 223, 181, 0.8);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.dark-mode .navbar.scrolled {
+    background-color: rgba(14, 44, 32, 0.8);
+}
 .brand-logo {
-    width: 52px;
-    height: 52px;
-    object-fit: contain;
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+}
+.brand-name {
+    color: var(--active);
+    font-size: 14px;
+}
+.navbar .nav-link,
+.navbar-toggler {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--active);
 }
 
-.brand-name {
-    font-size: .85rem;
-    line-height: 1.2;
-    white-space: normal;
+.dropdown-menu {
+    background-color: var(--background);
+}
+
+.dropdown-item {
+    color: var(--text);
+}
+
+.dropdown-item:hover {
+    background-color: #D3F3DE;
+    color: #197546;
+}
+
+.theme-btn {
+    background-color: transparent;
+    color: var(--text);
+    border: 1px solid #78C28E;
+    border-radius: 7px;
+    width: 38px;
+    height: 38px;
+}
+.hero-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 650px;
+    padding: 70px 0;
+
+    background:
+        linear-gradient(100deg, #A6DFB5FA, #62BB82BF),
+        url("./Assets/hero.jpg") center / cover no-repeat;
+}
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(to right, #18683C30 1px, transparent 1px),
+        linear-gradient(to bottom, #18683C30 1px, transparent 1px);
+    background-size: 96px 96px;
+}
+.hero-section::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(#299B5630, #299B5630)
+        0 96px / 96px 96px no-repeat,
+        linear-gradient(#C2ECCD80, #C2ECCD80)
+        192px 0 / 96px 96px no-repeat,
+        linear-gradient(#299B5640, #299B5640)
+        480px 96px / 96px 96px no-repeat,
+        linear-gradient(#C2ECCD80, #C2ECCD80)
+        864px 0 / 96px 96px no-repeat,
+        linear-gradient(#299B5640, #299B5640)
+        960px 96px / 96px 96px no-repeat;
+}
+.hero-label {
+    border: 2px solid #1b502d;
+    padding: 2px 12px;
+    border-radius: 16px;
+    color: #185C36;
+    font-size: 9px;
+    font-weight: 900;
+    margin-top: 400px;
+}
+.hero-title {
+    font-size: clamp(42px, 5vw, 76px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    color: #123E2A;
+    margin: 25px 0;
+}
+
+.hero-title span {
+    display: block;
+    color: #197546;
+}
+
+.hero-description {
+    color: #375B47;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.hero-card {
+    background-color: #B7E6C3B0;
+    border: 1px solid #379B5C;
+    border-radius: 18px;
+    outline: 1px solid #D3F3DE;
+    outline-offset: 5px;
+}
+
+.hero-image {
+    height: 308px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-text {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(transparent, #16452DBF);
+}
+.institution-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    height: 100%;
+    background-color: #B7E6C3;
+    border: 1px solid #57AD75;
+    border-radius: 8px;
+    color: #17462E;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.institution-card i {
+    background-color: #D3F3DE;
+    color: #197546;
+    padding: 8px 21px 10px 8px;
+    border-radius: 8px;
+}
+
+.institution-card small {
+    display: block;
+    font-size: 11px;
+}
+
+.institution-card:hover {
+    background-color: #D3F3DE;
+    color: #17462E;
+}
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: auto;
+        padding: 45px 0;
+    }
+
+    .hero-title {
+        font-size: 42px;
+        letter-spacing: -1px;
+    }
+
+    .hero-description {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        height: 230px;
+    }
+
+    .institution-card {
+        padding: 8px;
+        font-size: 12px;
+    }
 }
