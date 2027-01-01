@@ -13,9 +13,13 @@ body {
     color: var(--text);
 }
 
-main section[id],#education,#healthcare,#community {
+main section[id],
+#education,
+#healthcare,
+#community {
     scroll-margin-top: 100px;
 }
+
 .navbar {
     --nav-bg: #FFFFFF;
     --nav-text: #173B2C;
@@ -56,18 +60,12 @@ main section[id],#education,#healthcare,#community {
 .navbar .brand-name {
     color: var(--nav-accent) !important;
     font-size: 14px;
-    font-weight: 800;
-    line-height: 1.3;
-    letter-spacing: -0.3px;
 }
 
 .navbar .nav-link {
-    position: relative;
     isolation: isolate;
     padding: 10px 14px;
-    border-radius: 7px;
     font-size: 14px;
-    font-weight: 600;
     color: var(--nav-text) !important;
     background-image: linear-gradient(var(--nav-accent), var(--nav-accent));
     background-repeat: no-repeat;
@@ -88,22 +86,21 @@ main section[id],#education,#healthcare,#community {
     transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.navbar .nav-link:hover, .navbar .nav-link.active {
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
     color: var(--nav-accent) !important;
     background-size: 65% 2px;
 }
 
-.navbar .nav-link:hover::before, .navbar .nav-link.active::before {
+.navbar .nav-link:hover::before,
+.navbar .nav-link.active::before {
     opacity: 1;
     transform: scale(1);
 }
 
 .navbar .dropdown-menu {
-    padding: 8px;
-    background: #FFFFFFF5;
     backdrop-filter: blur(20px);
     border: 1px solid #19754620;
-    border-radius: 12px;
     box-shadow: 0 15px 40px #173B2C18;
 }
 
@@ -113,14 +110,13 @@ main section[id],#education,#healthcare,#community {
 
 .navbar .dropdown-item {
     padding: 10px 14px;
-    border-radius: 6px;
     color: var(--nav-text);
     font-size: 13px;
-    font-weight: 500;
     transition: all 0.3s ease;
 }
 
-.navbar .dropdown-item:hover, .navbar .dropdown-item:focus {
+.navbar .dropdown-item:hover,
+.navbar .dropdown-item:focus {
     background: #19754612;
     color: var(--nav-accent);
     transform: translateX(3px);
@@ -129,8 +125,6 @@ main section[id],#education,#healthcare,#community {
 .theme-btn {
     width: 38px;
     height: 38px;
-    display: grid;
-    place-items: center;
     color: var(--nav-accent);
     background: #19754608;
     border: 1px solid #19754625;
@@ -145,14 +139,11 @@ main section[id],#education,#healthcare,#community {
 }
 
 .navbar .btn-success {
-    position: relative;
     overflow: hidden;
     padding: 9px 22px;
     background: linear-gradient(135deg, #197546, #27985C);
-    border: none;
     border-radius: 8px;
     font-size: 13px;
-    font-weight: 700;
     transition: all 0.35s ease;
 }
 
@@ -168,32 +159,25 @@ main section[id],#education,#healthcare,#community {
     transition: left 0.6s ease;
 }
 
-.navbar .btn-success:hover::before {
-    left: 150%;
-}
-
 .navbar .btn-success:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 25px #19754635;
+}
+
+.navbar .btn-success:hover::before {
+    left: 150%;
 }
 
 .navbar-toggler {
     color: var(--nav-accent);
     border: none;
 }
-
 .hero-section {
     --tile-size: 96px;
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     min-height: 650px;
     padding: 70px 0;
-    background:
-        radial-gradient(ellipse at 0% 0%, #FFFFFFB0, transparent 45%),
-        radial-gradient(ellipse at 45% 100%, #9ED9AE50, transparent 40%),
-        linear-gradient(105deg, #E8F8ED 0%, #E8F8ED 35%, #D3F3DEE8 60%, #A6DFB599 100%),
-        url("./Assets/hero.jpg") center / cover no-repeat;
+    background: radial-gradient(ellipse at 0% 0%, #FFFFFFB0, transparent 45%), radial-gradient(ellipse at 45% 100%, #9ED9AE50, transparent 40%), linear-gradient(105deg, #E8F8ED 0%, #E8F8ED 35%, #D3F3DEE8 60%, #A6DFB599 100%), url("./Assets/hero.jpg") center / cover no-repeat;
 }
 
 .hero-section::before {
@@ -202,12 +186,7 @@ main section[id],#education,#healthcare,#community {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background-image:
-        linear-gradient(90deg, #19754618 1px, transparent 1px),
-        linear-gradient(#19754618 1px, transparent 1px),
-        linear-gradient(45deg, transparent 49.5%, #19754620 50%, transparent 50.5%),
-        linear-gradient(-45deg, transparent 49.5%, #19754620 50%, transparent 50.5%),
-        conic-gradient(from 45deg, #1975460C 0deg 90deg, transparent 90deg 180deg, #FFFFFF35 180deg 270deg, transparent 270deg 360deg);
+    background-image: linear-gradient(90deg, #19754618 1px, transparent 1px), linear-gradient(#19754618 1px, transparent 1px), linear-gradient(45deg, transparent 49.5%, #19754620 50%, transparent 50.5%), linear-gradient(-45deg, transparent 49.5%, #19754620 50%, transparent 50.5%), conic-gradient(from 45deg, #1975460C 0deg 90deg, transparent 90deg 180deg, #FFFFFF35 180deg 270deg, transparent 270deg 360deg);
     background-size: var(--tile-size) var(--tile-size);
     mask-image: linear-gradient(105deg, transparent 0%, #00000060 25%, #000000 65%, #000000B0 100%);
 }
@@ -221,31 +200,23 @@ main section[id],#education,#healthcare,#community {
     height: 180%;
     z-index: -1;
     pointer-events: none;
-    background: linear-gradient(90deg,
-            transparent 0%, #FFFFFF25 15%, #FFFFFF70 15.2%, #FFFFFF20 15.4%,
-            #FFFFFF08 30%, transparent 30%, transparent 43%, #19754620 43.2%,
-            #19754608 43.4%, #FFFFFF30 60%, #FFFFFF60 60.2%, transparent 60.4%,
-            transparent 80%, #19754612 80.2%, transparent 100%);
+    background: linear-gradient(90deg, transparent 0%, #FFFFFF25 15%, #FFFFFF70 15.2%, #FFFFFF20 15.4%, #FFFFFF08 30%, transparent 30%, transparent 43%, #19754620 43.2%, #19754608 43.4%, #FFFFFF30 60%, #FFFFFF60 60.2%, transparent 60.4%, transparent 80%, #19754612 80.2%, transparent 100%);
     transform: rotate(25deg);
     animation: glassMovement 15s ease-in-out infinite alternate;
 }
 
 .hero-label {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+    display: inline-block;
     width: fit-content;
-    padding: 5px 10px;
-    border: 1px solid #19754650;
-    border-radius: 4px;
-    background: #FFFFFF25;
-    color: #123E2A;
-    font-size: 10px;
-    font-weight: 900;
-    letter-spacing: 1.8px;
-    text-transform: uppercase;
-    margin-bottom: 15px;
-    -webkit-text-stroke: 0.3px currentColor;
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border-left: 3px solid #86efac;
+    backdrop-filter: blur(8px);
+    color: #197546;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
 }
 
 .hero-label::before {
@@ -258,6 +229,7 @@ main section[id],#education,#healthcare,#community {
 }
 
 .hero-title {
+    /* margin-top: 0; */
     font-size: clamp(42px, 5vw, 76px);
     font-weight: 800;
     line-height: 1.05;
@@ -266,7 +238,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .hero-title span {
-    display: block;
     color: #197546;
 }
 
@@ -282,7 +253,7 @@ main section[id],#education,#healthcare,#community {
     border-radius: 18px;
     outline: 1px solid #D3F3DE;
     outline-offset: 5px;
-    margin-bottom: 110px;
+    margin-bottom: 0;
 }
 
 .hero-image {
@@ -296,7 +267,6 @@ main section[id],#education,#healthcare,#community {
 
 .image-text {
     padding: 20px;
-    color: white;
     background: linear-gradient(transparent, #16452DBF);
 }
 
@@ -307,8 +277,12 @@ main section[id],#education,#healthcare,#community {
     border: 1px solid #57AD75;
     border-radius: 8px;
     color: #17462E;
-    text-decoration: none;
     transition: 0.3s;
+}
+
+.institution-card:hover {
+    background-color: #D3F3DE;
+    color: #17462E;
 }
 
 .institution-card i {
@@ -319,21 +293,19 @@ main section[id],#education,#healthcare,#community {
 }
 
 .institution-card small {
-    display: block;
     font-size: 11px;
-}
-
-.institution-card:hover {
-    background-color: #D3F3DE;
-    color: #17462E;
 }
 
 .hero-section .btn {
     padding: 12px 24px;
     border-radius: 7px;
     font-size: 14px;
-    font-weight: 700;
     transition: all 0.35s ease;
+}
+
+.hero-section .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #19754630;
 }
 
 .hero-section .btn-success {
@@ -349,11 +321,6 @@ main section[id],#education,#healthcare,#community {
     backdrop-filter: blur(8px);
 }
 
-.hero-section .btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 8px 20px #19754630;
-}
-
 .hero-section .btn-outline-success:hover {
     background: #D3F3DE;
     color: #197546;
@@ -362,10 +329,7 @@ main section[id],#education,#healthcare,#community {
 .impact-section {
     color: var(--text);
     min-height: 50vh;
-    background:
-        radial-gradient(circle at top left, #A6DFB580, transparent 35%),
-        radial-gradient(circle at bottom right, #82CFA150, transparent 40%),
-        linear-gradient(135deg, #e2f1e7, #D3F3DE);
+    background: radial-gradient(circle at top left, #A6DFB580, transparent 35%), radial-gradient(circle at bottom right, #82CFA150, transparent 40%), linear-gradient(135deg, #e2f1e7, #D3F3DE);
 }
 
 .impact-title {
@@ -408,11 +372,9 @@ main section[id],#education,#healthcare,#community {
 }
 
 .impact-icon {
-    display: grid;
     place-items: center;
     width: 35px;
     height: 35px;
-    margin-left: auto;
     margin-bottom: 15px;
     background: #D3F3DE;
     border: 1px solid #A6DFB5;
@@ -455,14 +417,9 @@ main section[id],#education,#healthcare,#community {
 }
 
 .about-section {
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     color: var(--text);
-    background:
-        radial-gradient(circle at top left, #A6DFB550, transparent 40%),
-        radial-gradient(circle at bottom right, #19754615, transparent 35%),
-        var(--background);
+    background: radial-gradient(circle at top left, #A6DFB550, transparent 40%), radial-gradient(circle at bottom right, #19754615, transparent 35%), var(--background);
 }
 
 .about-section::before {
@@ -491,8 +448,11 @@ main section[id],#education,#healthcare,#community {
     transition: transform 0.8s ease;
 }
 
+.about-section:hover::after {
+    transform: rotate(45deg) scale(1.1);
+}
+
 .about-label {
-    display: inline-block;
     color: var(--active);
     font-size: 13px;
     font-weight: 750;
@@ -510,6 +470,10 @@ main section[id],#education,#healthcare,#community {
     transition: width 0.5s ease;
 }
 
+.about-section:hover .about-label::after {
+    width: 85px;
+}
+
 .about-title {
     font-size: clamp(34px, 4vw, 52px);
     font-weight: 800;
@@ -519,7 +483,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .about-title span {
-    display: block;
     background: linear-gradient(110deg, var(--active), #48A36A);
     background-clip: text;
     -webkit-background-clip: text;
@@ -527,7 +490,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .about-content {
-    position: relative;
     padding: 12px 0 12px 30px;
 }
 
@@ -556,27 +518,13 @@ main section[id],#education,#healthcare,#community {
     opacity: 1;
 }
 
-.about-section:hover::after {
-    transform: rotate(45deg) scale(1.1);
-}
-
-.about-section:hover .about-label::after {
-    width: 85px;
-}
-
 .about-link {
-    position: relative;
-    overflow: hidden;
-    display: inline-flex;
-    align-items: center;
     gap: 15px;
     padding: 13px;
     background: linear-gradient(135deg, #197546, #2E985A);
-    color: white;
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
-    text-decoration: none;
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
@@ -610,6 +558,11 @@ main section[id],#education,#healthcare,#community {
     transition: 0.3s;
 }
 
+.about-text-link:hover {
+    color: var(--active);
+    text-decoration: underline;
+}
+
 .about-link i,
 .about-text-link i {
     transition: transform 0.3s ease;
@@ -620,18 +573,10 @@ main section[id],#education,#healthcare,#community {
     transform: translateX(5px);
 }
 
-.about-text-link:hover {
-    color: var(--active);
-    text-decoration: underline;
-}
-
 .institutions-section {
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     color: var(--text);
     background-color: #FFFFFF;
-    margin: 0;
     border-top: 2px solid transparent;
     border-bottom: 2px solid transparent;
     border-image: linear-gradient(to right, transparent, #82CFA1, #197546, #82CFA1, transparent) 1;
@@ -644,8 +589,7 @@ main section[id],#education,#healthcare,#community {
     z-index: -1;
     pointer-events: none;
     mask-image: none;
-    background: linear-gradient(125deg, transparent 55%, #F0F8F2 55%, #F0F8F2 75%, #C6E3CE 75%,
-            #C6E3CE 75.15%, transparent 75.15%, transparent 80%, #E8F5EB 80%);
+    background: linear-gradient(125deg, transparent 55%, #F0F8F2 55%, #F0F8F2 75%, #C6E3CE 75%, #C6E3CE 75.15%, transparent 75.15%, transparent 80%, #E8F5EB 80%);
 }
 
 .section-title {
@@ -662,6 +606,26 @@ main section[id],#education,#healthcare,#community {
     transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 
+.institution-tile::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    width: 0;
+    background: linear-gradient(90deg, #197546, #A6DFB5);
+    transition: width 0.5s ease;
+}
+
+.institution-tile:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px #19754620;
+}
+
+.institution-tile:hover::after {
+    width: 100%;
+}
+
 .institution-photo {
     height: 190px;
 }
@@ -676,6 +640,10 @@ main section[id],#education,#healthcare,#community {
     position: absolute;
     inset: 0;
     background: linear-gradient(to top, #0E2C2070, transparent 60%);
+}
+
+.institution-tile:hover .institution-photo img {
+    transform: scale(1.08);
 }
 
 .institution-content {
@@ -701,51 +669,21 @@ main section[id],#education,#healthcare,#community {
     color: var(--active);
     font-weight: 600;
     font-size: 14px;
-    text-decoration: none;
-}
-
-.institution-link i {
-    transition: transform 0.3s ease;
-}
-
-.institution-tile::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    height: 3px;
-    width: 0;
-    background: linear-gradient(90deg, #197546, #A6DFB5);
-    transition: width 0.5s ease;
-}
-
-.institution-tile:hover {
-    transform: translateY(-6px);
-    box-shadow: 0 15px 35px #19754620;
-}
-
-.institution-tile:hover .institution-photo img {
-    transform: scale(1.08);
-}
-
-.institution-tile:hover::after {
-    width: 100%;
 }
 
 .institution-link:hover {
     color: var(--active);
 }
 
+.institution-link i {
+    transition: transform 0.3s ease;
+}
+
 .institution-link:hover i {
     transform: translateX(5px);
 }
-
-/* ================= PROGRAMS ================= */
-
 .programs-section {
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     color: var(--text);
     background: radial-gradient(circle at left center, #A6DFB540, transparent 40%), var(--background);
 }
@@ -780,7 +718,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .program-title span {
-    display: block;
     background: linear-gradient(110deg, var(--active), #48A36A);
     background-clip: text;
     -webkit-background-clip: text;
@@ -794,16 +731,12 @@ main section[id],#education,#healthcare,#community {
 }
 
 .program-btn {
-    display: inline-flex;
-    align-items: center;
     gap: 15px;
     padding: 12px 20px;
     background: linear-gradient(135deg, #197546, #2E985A);
-    color: white;
     border-radius: 8px;
     font-size: 14px;
     font-weight: 600;
-    text-decoration: none;
     transition: 0.4s ease;
 }
 
@@ -814,18 +747,13 @@ main section[id],#education,#healthcare,#community {
 }
 
 .program-item {
-    position: relative;
-    overflow: hidden;
-    display: grid;
     grid-template-columns: 50px 1fr 35px;
-    align-items: center;
     gap: 16px;
     padding: 20px;
     background: linear-gradient(135deg, #FFFFFF, #F0F8F2);
     border: 1px solid #19754625;
     border-radius: 12px;
     color: var(--text);
-    text-decoration: none;
     transition: 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -841,41 +769,6 @@ main section[id],#education,#healthcare,#community {
     transition: height 0.4s ease;
 }
 
-.program-icon {
-    display: grid;
-    place-items: center;
-    width: 50px;
-    height: 50px;
-    color: #197546;
-    background: linear-gradient(135deg, #D3F3DE, #A6DFB5);
-    border-radius: 12px;
-    font-size: 22px;
-    transition: transform 0.4s ease;
-}
-
-.program-item h3 {
-    font-size: 18px;
-    font-weight: 700;
-    margin-bottom: 5px;
-}
-
-.program-item p {
-    font-size: 13px;
-    margin: 0;
-    opacity: 0.75;
-}
-
-.program-arrow {
-    display: grid;
-    place-items: center;
-    width: 35px;
-    height: 35px;
-    color: var(--active);
-    border: 1px solid #19754630;
-    border-radius: 50%;
-    transition: 0.4s ease;
-}
-
 .program-item:hover {
     color: var(--text);
     transform: translateX(6px);
@@ -887,8 +780,38 @@ main section[id],#education,#healthcare,#community {
     height: 100%;
 }
 
+.program-item h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.program-item p {
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+.program-icon {
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    color: #197546;
+    background: linear-gradient(135deg, #D3F3DE, #A6DFB5);
+    border-radius: 12px;
+    font-size: 22px;
+    transition: transform 0.4s ease;
+}
+
 .program-item:hover .program-icon {
     transform: rotate(-8deg) scale(1.08);
+}
+
+.program-arrow {
+    place-items: center;
+    width: 35px;
+    height: 35px;
+    color: var(--active);
+    border: 1px solid #19754630;
+    transition: 0.4s ease;
 }
 
 .program-item:hover .program-arrow {
@@ -898,9 +821,7 @@ main section[id],#education,#healthcare,#community {
 }
 
 .news-section {
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     color: var(--text);
     background: linear-gradient(125deg, transparent 65%, #19754606 65%), var(--background);
 }
@@ -917,7 +838,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .news-label {
-    display: inline-block;
     color: var(--active);
     font-size: 12px;
     font-weight: 750;
@@ -946,18 +866,12 @@ main section[id],#education,#healthcare,#community {
 }
 
 .news-btn {
-    position: relative;
-    overflow: hidden;
-    display: inline-flex;
-    align-items: center;
     gap: 15px;
     padding: 13px 22px;
     border-radius: 8px;
     background: linear-gradient(135deg, #155C3B, #2E985A);
-    color: white;
     font-size: 14px;
     font-weight: 650;
-    text-decoration: none;
     transition: 0.4s ease;
 }
 
@@ -987,36 +901,22 @@ main section[id],#education,#healthcare,#community {
 .small-news {
     --news-surface: #F8FDF9;
     --news-glass: #FFFFFFED;
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     color: var(--text);
-    text-decoration: none;
     border: 1px solid transparent;
     border-radius: 18px;
-    background:
-        linear-gradient(var(--news-surface), var(--news-surface)) padding-box,
-        linear-gradient(135deg, #82CFA1, #E3F5E8, #19754660) border-box;
+    background: linear-gradient(var(--news-surface), var(--news-surface)) padding-box, linear-gradient(135deg, #82CFA1, #E3F5E8, #19754660) border-box;
     box-shadow: 0 8px 25px #1975460D;
     transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease;
 }
 
-.featured-news {
-    padding: 8px;
-}
-
 .featured-image {
-    position: relative;
-    overflow: hidden;
     height: 235px;
     border-radius: 13px;
 }
 
 .featured-image img,
 .small-news-image img {
-    display: block;
-    width: 100%;
-    height: 100%;
     object-fit: cover;
     transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), filter 0.4s ease;
 }
@@ -1030,11 +930,8 @@ main section[id],#education,#healthcare,#community {
 }
 
 .news-content {
-    position: relative;
     z-index: 1;
     flex: 1;
-    display: flex;
-    flex-direction: column;
     margin: -35px 12px 5px;
     padding: 20px;
     background-color: var(--news-glass);
@@ -1045,8 +942,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .news-category {
-    display: inline-flex;
-    align-self: flex-start;
     padding: 5px 10px;
     background-color: #19754615;
     border: 1px solid #19754625;
@@ -1055,7 +950,6 @@ main section[id],#education,#healthcare,#community {
     font-size: 10px;
     font-weight: 750;
     letter-spacing: 1px;
-    text-transform: uppercase;
 }
 
 .news-content h3 {
@@ -1075,20 +969,15 @@ main section[id],#education,#healthcare,#community {
 
 .news-list {
     grid-template-rows: 1fr 1fr;
-    gap: 16px;
 }
 
 .small-news {
-    display: grid;
     grid-template-columns: 40% 1fr;
     gap: 5px;
 }
 
 .small-news-image {
-    position: relative;
-    overflow: hidden;
     min-height: 145px;
-    margin: 8px;
     border-radius: 12px;
 }
 
@@ -1102,9 +991,6 @@ main section[id],#education,#healthcare,#community {
 }
 
 .small-news-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
     padding: 18px 16px 18px 5px;
 }
 
@@ -1116,24 +1002,18 @@ main section[id],#education,#healthcare,#community {
 }
 
 .read-news {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
     gap: 10px;
-    margin-top: auto;
     color: var(--active);
     font-size: 13px;
     font-weight: 650;
 }
 
 .read-news i {
-    display: grid;
     place-items: center;
     width: 32px;
     height: 32px;
     background-color: #D3F3DE;
     color: #197546;
-    border-radius: 50%;
     transition: 0.4s ease;
 }
 
@@ -1186,15 +1066,12 @@ main section[id],#education,#healthcare,#community {
 }
 
 .contact-section {
-    position: relative;
     background: var(--background);
-    overflow: hidden;
 }
 
 .contact-shell {
     border: 1px solid rgba(25, 117, 70, 0.2);
     border-radius: 24px;
-    overflow: hidden;
     box-shadow: 0 15px 50px rgba(25, 117, 70, 0.08);
 }
 
@@ -1229,14 +1106,12 @@ main section[id],#education,#healthcare,#community {
 }
 
 .contact-label {
-    display: inline-block;
     padding: 6px 12px;
     border: 1px solid rgba(25, 117, 70, 0.3);
     border-radius: 5px;
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
-    text-transform: uppercase;
     color: #197546;
 }
 
@@ -1270,8 +1145,6 @@ main section[id],#education,#healthcare,#community {
 .contact-info i {
     width: 44px;
     height: 44px;
-    flex-shrink: 0;
-    display: grid;
     place-items: center;
     background: rgba(255, 255, 255, 0.6);
     border: 1px solid rgba(25, 117, 70, 0.15);
@@ -1314,19 +1187,14 @@ main section[id],#education,#healthcare,#community {
 }
 
 .social-link {
-    position: relative;
     isolation: isolate;
-    overflow: hidden;
     width: 42px;
     height: 42px;
-    display: grid;
     place-items: center;
     border: 1px solid rgba(25, 117, 70, 0.25);
-    border-radius: 50%;
     background: rgba(255, 255, 255, 0.5);
     color: #197546;
     font-size: 16px;
-    text-decoration: none;
     transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -1341,14 +1209,14 @@ main section[id],#education,#healthcare,#community {
     z-index: -1;
 }
 
-.social-link:hover::before {
-    transform: scale(1);
-}
-
 .social-link:hover {
     color: #fff;
     transform: translateY(-5px);
     box-shadow: 0 8px 18px rgba(25, 117, 70, 0.25);
+}
+
+.social-link:hover::before {
+    transform: scale(1);
 }
 
 .social-link i {
@@ -1381,7 +1249,6 @@ main section[id],#education,#healthcare,#community {
 .contact-form .form-label {
     font-size: 13px;
     font-weight: 600;
-    margin-bottom: 8px;
 }
 
 .contact-form .form-control {
@@ -1406,19 +1273,12 @@ main section[id],#education,#healthcare,#community {
 }
 
 .contact-btn {
-    position: relative;
-    overflow: hidden;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
     gap: 12px;
     padding: 13px 25px;
-    border: none;
     border-radius: 9px;
     background: linear-gradient(135deg, #197546, #27985C);
     color: white;
     font-size: 14px;
-    font-weight: 700;
     transition: all 0.35s ease;
 }
 
@@ -1434,14 +1294,14 @@ main section[id],#education,#healthcare,#community {
     transition: left 0.6s ease;
 }
 
-.contact-btn:hover::before {
-    left: 150%;
-}
-
 .contact-btn:hover {
     color: white;
     transform: translateY(-3px);
     box-shadow: 0 10px 25px rgba(25, 117, 70, 0.25);
+}
+
+.contact-btn:hover::before {
+    left: 150%;
 }
 
 .contact-btn i {
@@ -1458,7 +1318,6 @@ main section[id],#education,#healthcare,#community {
     outline-offset: 4px;
 }
 
-/* dark mode  */
 .dark-mode {
     --background: #0E2C20;
     --text: #FFFFFF;
@@ -1487,10 +1346,7 @@ main section[id],#education,#healthcare,#community {
 }
 
 .dark-mode .impact-section {
-    background:
-        radial-gradient(circle at top left, #19754680, transparent 35%),
-        radial-gradient(circle at bottom right, #24784960, transparent 40%),
-        linear-gradient(135deg, #0E2C20, #16452D);
+    background: radial-gradient(circle at top left, #19754680, transparent 35%), radial-gradient(circle at bottom right, #24784960, transparent 40%), linear-gradient(135deg, #0E2C20, #16452D);
 }
 
 .dark-mode .impact-card {
@@ -1503,8 +1359,7 @@ main section[id],#education,#healthcare,#community {
 }
 
 .dark-mode .institutions-section::before {
-    background: linear-gradient(125deg, transparent 55%, #16392A 55%, #16392A 75%, #397B50 75%,
-            #397B50 75.15%, transparent 75.15%, transparent 80%, #123629 80%);
+    background: linear-gradient(125deg, transparent 55%, #16392A 55%, #16392A 75%, #397B50 75%, #397B50 75.15%, transparent 75.15%, transparent 80%, #123629 80%);
 }
 
 .dark-mode .institution-tile {
@@ -1546,7 +1401,6 @@ main section[id],#education,#healthcare,#community {
     border-color: #82CFA1;
 }
 
-/* animation */
 @keyframes dropdownReveal {
     from {
         opacity: 0;
@@ -1628,6 +1482,193 @@ main section[id],#education,#healthcare,#community {
     }
 }
 
+.site-footer {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    background: linear-gradient(120deg, #123E2A, #0E2C20);
+    color: #E8F8ED;
+    border-top: 3px solid #82CFA1;
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: linear-gradient(#A6DFB50D 1px, transparent 1px), linear-gradient(90deg, #A6DFB50D 1px, transparent 1px);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(120deg, transparent 35%, black);
+}
+
+.site-footer::after {
+    content: "";
+    position: absolute;
+    right: -150px;
+    bottom: -220px;
+    width: 450px;
+    height: 450px;
+    z-index: -1;
+    border-radius: 50%;
+    border: 1px solid #A6DFB520;
+    box-shadow: 0 0 0 30px #A6DFB508, 0 0 0 60px #A6DFB505;
+    pointer-events: none;
+}
+
+.footer-logo {
+    width: 52px;
+    height: 52px;
+    object-fit: cover;
+}
+
+.footer-brand {
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.footer-description {
+    color: #B5D2BF;
+    font-size: 13px;
+    line-height: 1.8;
+    font-weight: 500;
+}
+
+.footer-title {
+    position: relative;
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    font-weight: 800;
+    color: #FFFFFF;
+}
+
+.footer-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 2px;
+    background: linear-gradient(90deg, #82CFA1, transparent);
+}
+
+.footer-links li {
+    margin-bottom: 11px;
+}
+
+.footer-links a {
+    position: relative;
+    display: inline-block;
+    color: #B5D2BF;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-links a::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    top: 50%;
+    width: 0;
+    height: 2px;
+    background: #A6DFB5;
+    transition: width 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FFFFFF;
+    transform: translateX(8px);
+}
+
+.footer-links a:hover::before {
+    width: 6px;
+}
+
+.footer-social {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #A6DFB530;
+    border-radius: 8px;
+    background: #FFFFFF08;
+    color: #A6DFB5;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.35s ease;
+}
+
+.footer-social::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(135deg, #197546, #27985C);
+    transform: translateY(100%);
+    transition: transform 0.35s ease;
+}
+
+.footer-social:hover {
+    color: white;
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px #00000020;
+}
+
+.footer-social:hover::before {
+    transform: translateY(0);
+}
+
+.footer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    border: 1px solid #A6DFB540;
+    border-radius: 7px;
+    color: #E8F8ED;
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-btn:hover {
+    background: #197546;
+    color: white;
+    border-color: #82CFA1;
+}
+
+.footer-bottom {
+    border-top: 1px solid #A6DFB520;
+}
+
+.footer-bottom p {
+    font-size: 11px;
+    font-weight: 500;
+    color: #B5D2BF;
+}
+
+.footer-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #A6DFB5;
+    font-size: 12px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.footer-top:hover {
+    color: white;
+    transform: translateY(-3px);
+}
 
 @media (min-width: 768px) and (hover: hover) and (pointer: fine) {
     .navbar .dropdown:hover>.dropdown-menu {
@@ -1681,6 +1722,9 @@ main section[id],#education,#healthcare,#community {
     .hero-section {
         min-height: auto;
     }
+    .hero-section .btn{
+        margin-bottom: 50px;
+    }
 }
 
 @media (max-width: 767.98px) {
@@ -1693,7 +1737,8 @@ main section[id],#education,#healthcare,#community {
         overflow-y: auto;
     }
 
-    .navbar .nav-link:hover, .navbar .nav-link.active {
+    .navbar .nav-link:hover,
+    .navbar .nav-link.active {
         background-size: 0% 2px;
     }
 
@@ -1734,6 +1779,10 @@ main section[id],#education,#healthcare,#community {
 
     .hero-image {
         height: 230px;
+    }
+
+    .hero-section .btn{
+        margin-bottom: 50px;
     }
 
     .institution-card {
@@ -1785,18 +1834,17 @@ main section[id],#education,#healthcare,#community {
         overflow-wrap: anywhere;
     }
 
-    .hero-label {
-        max-width: 100%;
-    }
-
-    .hero-label::before,
-    .institution-card i {
-        flex-shrink: 0;
-    }
-
     .hero-section .btn {
-        max-width: 100%;
         white-space: normal;
+        width: 100%;
+        justify-content: center;
+    }
+    .hero-card{
+        margin-top: 55px;
+    }
+    .hero-description{
+        padding: 10px;
+        font-size: 9px;
     }
 
     .program-item {
@@ -1854,6 +1902,11 @@ main section[id],#education,#healthcare,#community {
     .contact-side,
     .contact-form {
         padding: 20px;
+    }
+
+    .site-footer .footer-bottom {
+        justify-content: center !important;
+        text-align: center;
     }
 }
 

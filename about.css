@@ -1,0 +1,541 @@
+/* ================= BASE ================= */
+
+.about-page {
+    --ap-bg: #FFF;
+    --ap-soft: #F4F9F5;
+    --ap-text: #173B2C;
+    --ap-muted: #496557;
+    --ap-green: #197546;
+    --ap-line: #19754624;
+    --ap-hero: linear-gradient(115deg, #F0FAF2, #D3F3DE 55%, #BCE6C9);
+
+    color: var(--ap-text);
+    background: var(--ap-bg);
+}
+
+.about-page p {
+    font-size: 15px;
+    line-height: 1.85;
+    font-weight: 400;
+    color: var(--ap-muted);
+}
+
+.ap-section {
+    padding: 64px 0;
+}
+
+.ap-tint {
+    background: var(--ap-soft);
+    border-block: 1px solid var(--ap-line);
+}
+
+.ap-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.8px;
+    font-weight: 900;
+    color: var(--ap-green);
+}
+
+.ap-label::before {
+    content: "";
+    width: 24px;
+    height: 3px;
+    background: currentColor;
+    border-radius: 5px;
+}
+
+.ap-title {
+    font-size: clamp(30px, 3.8vw, 48px);
+    font-weight: 900;
+    line-height: 1.16;
+    letter-spacing: -1.6px;
+}
+
+.ap-title span {
+    color: var(--ap-green);
+}
+
+.about-page h3 {
+    font-size: 19px;
+    font-weight: 800;
+    letter-spacing: -.35px;
+}
+
+.about-page a:focus-visible {
+    outline: 2px solid var(--ap-green);
+    outline-offset: 4px;
+}
+
+
+/* ================= PAGE HEADER ================= */
+
+.ap-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 55px 0 65px;
+    background: var(--ap-hero);
+    border-bottom: 1px solid var(--ap-line);
+}
+
+.ap-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(90deg, var(--ap-line) 1px, transparent 1px),
+        linear-gradient(var(--ap-line) 1px, transparent 1px),
+        conic-gradient(from 90deg, #1975460B 25%, transparent 0 75%, #FFFFFF38 0);
+    background-size: 72px 72px, 72px 72px, 144px 144px;
+    mask-image: linear-gradient(90deg, transparent, #000 70%);
+}
+
+.ap-hero::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    right: -65px;
+    top: -160px;
+    width: 400px;
+    height: 400px;
+    border: 1px solid var(--ap-line);
+    border-radius: 35px;
+    transform: rotate(35deg);
+    box-shadow: 0 0 0 32px #FFFFFF20, 0 0 0 65px #1975460C;
+    pointer-events: none;
+}
+
+.ap-hero .breadcrumb {
+    font-size: 13px;
+}
+
+.ap-hero .breadcrumb a {
+    color: var(--ap-green);
+    text-decoration: none;
+}
+
+.ap-hero .breadcrumb-item.active,
+.ap-hero .breadcrumb-item::before {
+    color: var(--ap-muted);
+}
+
+.ap-hero h1 {
+    font-size: clamp(48px, 7vw, 86px);
+    font-weight: 900;
+    letter-spacing: -4px;
+    line-height: 1;
+    margin-bottom: 18px;
+}
+
+.ap-hero h1 span {
+    color: var(--ap-green);
+}
+
+.ap-hero p {
+    max-width: 610px;
+    font-size: 17px;
+}
+
+.ap-jump {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 18px;
+    padding: 14px 22px;
+    background: var(--ap-bg);
+    border: 1px solid var(--ap-line);
+    border-radius: 12px;
+    box-shadow: 0 12px 30px #173B2C0C;
+}
+
+.ap-jump a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--ap-line);
+    color: var(--ap-text);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color .25s;
+}
+
+.ap-jump a:nth-last-child(-n+2) {
+    border-bottom: 0;
+}
+
+.ap-jump i {
+    color: var(--ap-green);
+    font-size: 10px;
+    transition: transform .25s;
+}
+
+.ap-jump a:hover {
+    color: var(--ap-green);
+}
+
+.ap-jump a:hover i {
+    transform: translateY(3px);
+}
+
+
+/* ================= INTRODUCTION & HISTORY ================= */
+
+.ap-prose {
+    border-left: 1px solid var(--ap-line);
+    padding-left: 26px;
+}
+
+.about-page .ap-lead {
+    font-size: 19px;
+    font-weight: 600;
+    color: var(--ap-text);
+}
+
+.ap-timeline {
+    border-left: 1px solid var(--ap-line);
+    margin-left: 9px;
+    padding-left: 27px;
+}
+
+.ap-timeline article {
+    position: relative;
+    padding: 0 0 22px;
+}
+
+.ap-timeline article:last-child,
+.ap-timeline article p:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.ap-timeline article::before {
+    content: "";
+    position: absolute;
+    left: -34px;
+    top: 4px;
+    width: 13px;
+    height: 13px;
+    background: var(--ap-green);
+    border: 3px solid var(--ap-soft);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px var(--ap-green);
+}
+
+
+/* ================= MISSION & VISION ================= */
+
+.ap-purpose {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 28px;
+    border: 1px solid var(--ap-line);
+    border-radius: 15px;
+    background: var(--ap-soft);
+    transition: transform .3s, box-shadow .3s;
+}
+
+.ap-purpose::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    width: 150px;
+    height: 150px;
+    right: -50px;
+    top: -50px;
+    border: 1px solid var(--ap-line);
+    border-radius: 22px;
+    transform: rotate(35deg);
+    box-shadow: 0 0 0 20px #19754609, 0 0 0 40px #19754606;
+}
+
+.ap-symbol {
+    display: grid;
+    place-items: center;
+    width: 45px;
+    height: 45px;
+    margin-bottom: 18px;
+    background: #19754612;
+    border: 1px solid var(--ap-line);
+    border-radius: 11px;
+    color: var(--ap-green);
+    font-size: 20px;
+}
+
+.ap-purpose h3 {
+    font-size: 24px;
+}
+
+.ap-vision {
+    background: var(--ap-hero);
+}
+
+.ap-purpose:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px #173B2C0E;
+}
+
+
+/* ================= VALUES & OBJECTIVES ================= */
+
+.ap-value {
+    position: relative;
+    padding: 0 0 0 38px;
+}
+
+.ap-value>i {
+    position: absolute;
+    top: 3px;
+    left: 0;
+    color: var(--ap-green);
+    font-size: 21px;
+}
+
+.ap-value p,
+.ap-objectives p {
+    margin-bottom: 0;
+}
+
+.ap-objectives li {
+    display: flex;
+    gap: 15px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--ap-line);
+}
+
+.ap-objectives li:first-child {
+    padding-top: 0;
+}
+
+.ap-objectives li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+}
+
+.ap-objectives li>i {
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #19754612;
+    color: var(--ap-green);
+    font-size: 13px;
+}
+
+
+/* ================= INSTITUTIONS ================= */
+
+.ap-institution {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    padding: 23px;
+    border: 1px solid var(--ap-line);
+    border-radius: 12px;
+    background: var(--ap-bg);
+    color: var(--ap-text);
+    text-decoration: none;
+    transition: transform .3s, border-color .3s, box-shadow .3s;
+}
+
+.ap-institution::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 3px;
+    background: linear-gradient(90deg, var(--ap-green), #A6DFB5, transparent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .3s;
+}
+
+.ap-institution:hover {
+    color: var(--ap-text);
+    border-color: var(--ap-green);
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px #173B2C12;
+}
+
+.ap-institution:hover::before {
+    transform: scaleX(1);
+}
+
+.ap-institution span {
+    margin-top: auto;
+    color: var(--ap-green);
+    font-size: 13px;
+}
+
+.ap-institution span i,
+.ap-link i {
+    margin-left: 5px;
+    transition: transform .3s;
+}
+
+.ap-institution:hover span i,
+.ap-link:hover i {
+    transform: translateX(4px);
+}
+
+
+/* ================= LEADERSHIP & IMPACT ================= */
+
+.ap-impact {
+    padding-left: 26px;
+}
+
+.ap-link {
+    color: var(--ap-green);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.ap-link:hover {
+    color: var(--ap-green);
+    text-decoration: underline;
+}
+
+
+/* ================= CONTACT CTA ================= */
+
+.ap-cta {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 28px 34px;
+    border-radius: 14px;
+    color: #FFF;
+    background: linear-gradient(115deg, #123E2A, #197546);
+}
+
+.ap-cta::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background-image:
+        linear-gradient(#FFFFFF18 1px, transparent 1px),
+        linear-gradient(90deg, #FFFFFF18 1px, transparent 1px);
+    background-size: 45px 45px;
+    mask-image: linear-gradient(90deg, transparent, #000);
+}
+
+.ap-cta h2 {
+    font-size: clamp(24px, 3vw, 34px);
+    font-weight: 800;
+}
+
+.ap-cta p {
+    color: #D3F3DE;
+}
+
+.ap-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: #123E2A;
+    background: #D3F3DE;
+    padding: 11px 19px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background .3s, transform .3s;
+}
+
+.ap-cta-btn:hover {
+    color: #123E2A;
+    background: #FFF;
+    transform: translateY(-2px);
+}
+
+
+/* ================= DARK MODE ================= */
+
+.dark-mode .about-page {
+    --ap-bg: #0E2C20;
+    --ap-soft: #143B2A;
+    --ap-text: #F4FFF7;
+    --ap-muted: #C2DECC;
+    --ap-green: #A6DFB5;
+    --ap-line: #A6DFB530;
+    --ap-hero: linear-gradient(115deg, #143B2A, #205239, #286345);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991.98px) {
+    .ap-section {
+        padding: 48px 0;
+    }
+
+    .ap-prose {
+        border-left: 0;
+        padding-left: calc(var(--bs-gutter-x) * .5);
+    }
+
+    .ap-jump {
+        max-width: 610px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .ap-hero {
+        padding: 40px 0;
+    }
+
+    .ap-hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .ap-hero p {
+        font-size: 15px;
+    }
+
+    .ap-section {
+        padding: 36px 0;
+    }
+
+    .ap-title {
+        letter-spacing: -1px;
+    }
+
+    .ap-jump {
+        padding: 9px 12px;
+        gap: 0 10px;
+    }
+
+    .ap-jump a {
+        font-size: 12px;
+    }
+
+    .ap-purpose,
+    .ap-cta {
+        padding: 22px;
+    }
+
+    .ap-cta-btn {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-page *,
+    .about-page *::before,
+    .about-page *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}

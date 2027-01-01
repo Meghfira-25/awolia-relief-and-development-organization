@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="education.css">
+    <title>Document</title>
+</head>
+<body>
+     <nav class="navbar navbar-expand-md sticky-top py-3" aria-label="Main navigation">
+        <div class="container-fluid px-3 px-xl-5">
+            <div class="navbar-brand d-flex align-items-center gap-2">
+                <img class="brand-logo rounded-circle" src="./Assets/logo.jpg" alt="Awolia logo">
+                <span class="brand-name fw-bold">Awolia Relief &amp;<br> Development Organization</span>
+            </div>
+
+            <button class="navbar-toggler border-0 shadow-none" data-bs-toggle="collapse" data-bs-target="#navLinks" type="button" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navLinks">
+                <ul class="navbar-nav mx-auto gap-lg-1 gap-xl-3">
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="#home" aria-current="page">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="./about/about.html">About</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle fw-bold" href="#" data-bs-toggle="dropdown" aria-expanded="false">Institutions</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#education">Education</a></li>
+                            <li><a class="dropdown-item" href="#healthcare">Healthcare</a></li>
+                            <li><a class="dropdown-item" href="#community">Community</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#programs">Programs</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#news">News</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="d-flex align-items-center gap-2">
+                    <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle dark mode"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+                    <a href="#" class="btn btn-success px-2 px-lg-3 fw-bold">Donate</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="education-page">
+
+    <!-- ================= HERO ================= -->
+
+    <section class="edu-hero">
+        <div class="container">
+            <nav aria-label="Breadcrumb">
+                <ol class="breadcrumb mb-4">
+                    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../../index.html#institutions">Institutions</a></li>
+                    <li class="breadcrumb-item active">Education</li>
+                </ol>
+            </nav>
+
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-6">
+                    <span class="edu-label">Awolia Muslim Mission Schools</span>
+                    <h1>Knowledge.<br>Faith.<br><span>Excellence.</span></h1>
+                    <p>Empowering generations through academic excellence, Islamic values and educational opportunities from kindergarten to college.</p>
+
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#branches" class="edu-btn">Explore our schools <i class="fa-solid fa-arrow-right"></i></a>
+                        <a href="#admissions" class="edu-btn edu-btn-outline">Admissions</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="edu-hero-visual">
+                        <div class="edu-hero-photo"></div>
+                        <div class="edu-hero-caption">
+                            <small>ESTABLISHED IN 1944 E.C.</small>
+                            <h3 class="mb-0">Educating generations.</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ABOUT EDUCATION ================= -->
+
+    <section class="edu-section" id="education-overview">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <span class="edu-label">About Awolia Education</span>
+                    <h2 class="edu-title">A legacy of <span>knowledge and service.</span></h2>
+                </div>
+
+                <div class="col-lg-7 edu-prose">
+                    <p class="edu-lead">Awolia's educational history began in the Piassa campus in 1944 E.C., established to serve the Muslim community through education.</p>
+
+                    <p>Its educational approach brings together academic learning and Islamic education. Over time, the institution expanded from its original campus to include school and higher education opportunities.</p>
+
+                    <p class="mb-0">Today, our educational vision is to nurture knowledgeable, responsible learners who make positive contributions to their communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= OUR BRANCHES ================= -->
+
+    <section class="edu-section edu-tint" id="branches">
+        <div class="container">
+            <span class="edu-label">Our Schools</span>
+            <h2 class="edu-title">Three campuses. <span>One educational mission.</span></h2>
+
+            <div class="row g-3">
+
+                <!-- Winget Branch -->
+                <div class="col-md-4">
+                    <article class="edu-branch h-100" id="winget">
+                        <i class="fa-solid fa-school edu-icon"></i>
+                        <h3>Winget / Asko</h3>
+                        <p class="edu-branch-name">Awolia No. 1 — Main Campus</p>
+
+                        <ul class="list-unstyled edu-branch-details">
+                            <li><i class="fa-solid fa-location-dot"></i> Winget, Addis Ababa</li>
+                            <li><i class="fa-solid fa-book-open"></i> KG, Grades 1–12 and college</li>
+                            <li><i class="fa-solid fa-graduation-cap"></i> School and higher education</li>
+                        </ul>
+
+                        <p>Awolia's main campus brings together early childhood, primary, middle and secondary school education, alongside the college.</p>
+
+                        <details class="mb-3">
+                            <summary class="edu-link d-inline-block">More about Winget</summary>
+                            <p class="mt-2">School announcements document regional examination achievements, student awards and educational sponsorship.</p>
+                            <a href="https://www.awoliacollege.edu.et/" class="edu-link">Visit Awolia College <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </details>
+
+                        <a href="#admissions" class="edu-link">Admission inquiries <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <!-- Piassa Branch -->
+                <div class="col-md-4">
+                    <article class="edu-branch h-100" id="piassa">
+                        <i class="fa-solid fa-school edu-icon"></i>
+                        <h3>Piassa</h3>
+                        <p class="edu-branch-name">Awolia No. 1 — Original Campus</p>
+
+                        <ul class="list-unstyled edu-branch-details">
+                            <li><i class="fa-solid fa-location-dot"></i> Piassa, Addis Ababa</li>
+                            <li><i class="fa-solid fa-book-open"></i> Grades 1–8</li>
+                            <li><i class="fa-solid fa-landmark"></i> Historic educational campus</li>
+                        </ul>
+
+                        <p>Piassa is the original site of Awolia's educational journey, with a history dating to 1944 E.C.</p>
+
+                        <details class="mb-3">
+                            <summary class="edu-link d-inline-block">More about Piassa</summary>
+                            <p class="mt-2">In 2016 E.C., the school reported that all its Grade 6 and Grade 8 regional examination candidates advanced to the next grade. Confirm current grade availability with the administration.</p>
+                        </details>
+
+                        <a href="#admissions" class="edu-link">Admission inquiries <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+                <!-- Nusir Branch -->
+                <div class="col-md-4">
+                    <article class="edu-branch h-100" id="nusir">
+                        <i class="fa-solid fa-school edu-icon"></i>
+                        <h3>Nusir</h3>
+                        <p class="edu-branch-name">Awolia No. 2 — ነስር Campus</p>
+
+                        <ul class="list-unstyled edu-branch-details">
+                            <li><i class="fa-solid fa-location-dot"></i> Kolfe Keranio, Addis Ababa</li>
+                            <li><i class="fa-solid fa-book-open"></i> KG through Grade 11 (2017 E.C.)</li>
+                            <li><i class="fa-solid fa-children"></i> School education</li>
+                        </ul>
+
+                        <p>Nusir serves learners from kindergarten through secondary school. The 2017 E.C. parent-day program recognized students from KG through Grade 11.</p>
+
+                        <details class="mb-3">
+                            <summary class="edu-link d-inline-block">More about Nusir</summary>
+                            <p class="mt-2">The school reported a 100% Grade 6 and 98.7% Grade 8 progression result for 2017 E.C.</p>
+                        </details>
+
+                        <a href="#admissions" class="edu-link">Admission inquiries <i class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= FACILITIES ================= -->
+
+    <section class="edu-section" id="facilities">
+        <div class="container">
+            <span class="edu-label">Facilities &amp; Resources</span>
+            <h2 class="edu-title">Learning through <span>experience.</span></h2>
+            <p class="mb-4">Providing learning resources and opportunities for academic and practical development.</p>
+
+            <div class="row g-3">
+                <div class="col-md-4">
+                    <figure class="edu-facility edu-library h-100 mb-0">
+                        <figcaption>
+                            <i class="fa-solid fa-book"></i>
+                            <h3>Libraries</h3>
+                            <p>Reading, research and independent study.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-md-4">
+                    <figure class="edu-facility edu-lab h-100 mb-0">
+                        <figcaption>
+                            <i class="fa-solid fa-language"></i>
+                            <h3>Language Laboratories</h3>
+                            <p>Arabic language learning and practice at the college.</p>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="col-md-4">
+                    <article class="edu-branch h-100">
+                        <i class="fa-solid fa-screwdriver-wrench edu-icon"></i>
+                        <h3>Vocational Workshops</h3>
+                        <p>Hands-on technical learning opportunities at the college.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="row g-3 mt-3">
+                <div class="col-md-6">
+                    <article class="edu-branch h-100">
+                        <i class="fa-solid fa-flask edu-icon"></i>
+                        <h3>School Science Laboratories</h3>
+                        <p class="mb-0">Contact your branch to learn about science lab availability and practical learning resources.</p>
+                    </article>
+                </div>
+
+                <div class="col-md-6">
+                    <article class="edu-branch h-100">
+                        <i class="fa-solid fa-computer edu-icon"></i>
+                        <h3>ICT &amp; Learning Technology</h3>
+                        <p class="mb-0">Ask your branch about computer facilities and educational technology.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= STUDENT SUPPORT ================= -->
+
+    <section class="edu-section edu-tint" id="student-support">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <span class="edu-label">Student Support</span>
+                    <h2 class="edu-title">Supporting <span>every learner.</span></h2>
+                    <p>Educational success is supported by learning opportunities, encouragement and collaboration with families.</p>
+                </div>
+
+                <div class="col-lg-7">
+                    <ul class="edu-life-list list-unstyled mb-0">
+                        <li>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <h3>Educational Sponsorship</h3>
+                                <p class="mb-0">Supporting academic excellence through sponsorship opportunities awarded to high-performing students in past academic years.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-award"></i>
+                            <div>
+                                <h3>Academic Recognition</h3>
+                                <p class="mb-0">Recognizing the achievements of students, teachers and support staff.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-people-group"></i>
+                            <div>
+                                <h3>Parents &amp; School Community</h3>
+                                <p class="mb-0">Encouraging collaboration between families and the school through parent-day programs and educational events.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <i class="fa-solid fa-book-open"></i>
+                            <div>
+                                <h3>Academic Guidance</h3>
+                                <p class="mb-0">Ask your branch about tutorials, examination preparation, counseling and other available support services.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= STUDENT LIFE ================= -->
+
+    <section class="edu-section" id="student-life">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <div class="edu-life-photo"></div>
+                </div>
+
+                <div class="col-lg-7">
+                    <span class="edu-label">Student Life</span>
+                    <h2 class="edu-title">Growing beyond <span>the classroom.</span></h2>
+                    <p>Awolia school celebrations have included educational presentations, poetry, nasheeds and recognition of student achievements.</p>
+
+                    <ul class="edu-life-list list-unstyled mb-0">
+                        <li><i class="fa-solid fa-book-quran"></i> Islamic education and character development</li>
+                        <li><i class="fa-solid fa-microphone-lines"></i> Student presentations and creative activities</li>
+                        <li><i class="fa-solid fa-people-group"></i> Parent days and school community events</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ACHIEVEMENTS ================= -->
+
+    <section class="edu-section edu-tint" id="achievements">
+        <div class="container">
+            <span class="edu-label">Academic Achievements</span>
+            <h2 class="edu-title">Celebrating <span>student success.</span></h2>
+
+            <div class="edu-reach">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-4">
+                        <h2>Reported examination results</h2>
+                        <p class="mb-0">Historical results from school announcements.</p>
+                    </div>
+
+                    <div class="col-4 col-lg">
+                        <div class="edu-stat">
+                            <strong>100%</strong>
+                            <span>Piassa, Grades 6 &amp; 8<br>2016 E.C.</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4 col-lg">
+                        <div class="edu-stat">
+                            <strong>100%</strong>
+                            <span>Nusir, Grade 6<br>2017 E.C.</span>
+                        </div>
+                    </div>
+
+                    <div class="col-4 col-lg">
+                        <div class="edu-stat">
+                            <strong>98.7%</strong>
+                            <span>Nusir, Grade 8<br>2017 E.C.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= ADMISSIONS ================= -->
+
+    <section class="edu-section" id="admissions">
+        <div class="container">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-5">
+                    <span class="edu-label">Admissions</span>
+                    <h2 class="edu-title">Begin your <span>learning journey.</span></h2>
+                    <p>Contact Awolia to confirm current admission dates, available grades, required documents and registration information.</p>
+                    <a href="../../index.html#contact" class="edu-btn">Contact admissions <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="col-lg-7">
+                    <ol class="edu-steps list-unstyled mb-0">
+                        <li>
+                            <span>01</span>
+                            <div>
+                                <h3>Choose your campus</h3>
+                                <p>Explore the three branches and confirm the educational level you need.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <span>02</span>
+                            <div>
+                                <h3>Confirm the requirements</h3>
+                                <p>Ask the administration about eligibility, documents and registration dates.</p>
+                            </div>
+                        </li>
+
+                        <li>
+                            <span>03</span>
+                            <div>
+                                <h3>Complete registration</h3>
+                                <p>Follow the admission instructions provided by the institution.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container pt-5">
+        <div class="row g-4 pb-4">
+
+            <!-- Organization -->
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                    <img src="./Assets/logo.jpg" class="footer-logo rounded-circle" alt="Awolia logo">
+                    <h5 class="footer-brand mb-0">Awolia Relief &amp;<br>Development Organization</h5>
+                </div>
+                <p class="footer-description">Empowering individuals and transforming communities through education, healthcare and sustainable development.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="col-lg-2 col-6">
+                <h6 class="footer-title">Quick Links</h6>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Institutions -->
+            <div class="col-lg-3 col-6">
+                <h6 class="footer-title">Our Institutions</h6>
+                <ul class="footer-links list-unstyled">
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="healthcare.html">Healthcare</a></li>
+                    <li><a href="community.html">Community Development</a></li>
+                </ul>
+            </div>
+
+            <!-- Social Media -->
+            <div class="col-lg-3 col-md-6">
+                <h6 class="footer-title">Stay Connected</h6>
+                <p class="footer-description">Follow our latest activities and updates.</p>
+
+                <div class="d-flex flex-wrap gap-2 mb-3">
+                    <a href="#" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="footer-social" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="footer-social" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+
+                <a href="index.html#contact" class="footer-btn">Get in touch <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-bottom d-flex justify-content-between align-items-center flex-wrap gap-3 py-3">
+            <p class="mb-0">&copy; 2026 Awolia Relief &amp; Development Organization. All rights reserved.</p>
+            <a href="#top" class="footer-top" aria-label="Back to top">Back to top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+    </div>
+</footer>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="../../main.js"></script>
+</body>
+</html>

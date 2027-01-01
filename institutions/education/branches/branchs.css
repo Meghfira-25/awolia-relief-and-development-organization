@@ -1,0 +1,322 @@
+/* ================= BRANCH BASE ================= */
+
+.branch-page {
+    --br-bg: #FFF;
+    --br-soft: #F4F9F5;
+    --br-text: #173B2C;
+    --br-muted: #486456;
+    --br-green: #197546;
+    --br-border: #19754625;
+    --br-cover: linear-gradient(95deg, #F0FAF2 12%, #D3F3DEEE 48%, #B5E3C47A 100%);
+    color: var(--br-text); background: var(--br-bg);
+}
+
+.winget {
+    --campus-photo: url("../../../Assets/winget.jpg");
+    --library-photo: url("../../../Assets/winget-library.jpg");
+    --language-photo: url("../../../Assets/winget-language-lab.jpg");
+    --workshop-photo: url("../../../Assets/winget-workshop.jpg");
+    --life-photo: url("../../../Assets/winget-student-life.jpg");
+}
+
+.branch-page p { color: var(--br-muted); font-size: 15px; font-weight: 400; line-height: 1.8; }
+
+.branch-page h3 { font-size: 19px; font-weight: 800; letter-spacing: -.35px; }
+
+.branch-page a:focus-visible { outline: 2px solid var(--br-green); outline-offset: 4px; }
+
+.br-section { padding: 56px 0; }
+
+.br-tint { background: var(--br-soft); border-block: 1px solid var(--br-border); }
+
+.br-label {
+    display: inline-flex; align-items: center; gap: 8px;
+    color: var(--br-green); font-size: 11px;
+    font-weight: 900; letter-spacing: 1.5px; text-transform: uppercase;
+}
+
+.br-label::before { content: ""; width: 22px; height: 3px; background: currentColor; border-radius: 5px; }
+
+.br-title {
+    font-size: clamp(30px, 4vw, 48px); line-height: 1.13;
+    letter-spacing: -1.8px; font-weight: 900; margin: 12px 0 18px;
+}
+
+.br-title span, .br-hero h1 span { color: var(--br-green); }
+
+.br-icon {
+    display: grid; place-items: center; width: 44px; height: 44px;
+    flex-shrink: 0; color: var(--br-green); background: #19754612;
+    border: 1px solid var(--br-border); border-radius: 10px; font-size: 19px;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.br-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 12px 18px; background: #197546; border: 1px solid #197546;
+    border-radius: 8px; color: #FFF; text-decoration: none; font-size: 13px;
+    transition: transform .3s, background .3s, box-shadow .3s;
+}
+
+.br-btn:hover { color: #FFF; background: #125B36; transform: translateY(-2px); box-shadow: 0 8px 20px #19754630; }
+
+.br-btn-outline { background: transparent; color: var(--br-green); border-color: var(--br-green); }
+
+.br-btn-outline:hover { background: #197546; color: #FFF; }
+
+.br-link { color: var(--br-green); font-size: 13px; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; }
+
+.br-link:hover { color: var(--br-green); text-decoration: underline; }
+
+
+/* ================= HERO ================= */
+
+.br-hero {
+    position: relative; isolation: isolate; overflow: hidden;
+    padding: 42px 0 72px;
+    background: var(--br-cover), var(--campus-photo, none) center/cover no-repeat, #C2E8CF;
+}
+
+.br-hero::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background-image:
+        linear-gradient(90deg, var(--br-border) 1px, transparent 1px),
+        linear-gradient(var(--br-border) 1px, transparent 1px),
+        conic-gradient(from 90deg, #1975460B 25%, transparent 0 75%, #FFFFFF30 0);
+    background-size: 80px 80px, 80px 80px, 160px 160px;
+    mask-image: linear-gradient(90deg, transparent, #000 70%);
+}
+
+.br-hero .breadcrumb { font-size: 13px; }
+
+.br-hero .breadcrumb a { color: var(--br-green); text-decoration: none; }
+
+.br-hero .breadcrumb-item.active,
+.br-hero .breadcrumb-item::before { color: var(--br-muted); }
+
+.br-hero h1 {
+    font-size: clamp(46px, 6vw, 82px); font-weight: 900;
+    letter-spacing: -3px; line-height: 1.04; margin: 14px 0 18px;
+}
+
+.br-hero p { max-width: 580px; font-size: 17px; }
+
+.br-facts {
+    padding: 12px 22px; border: 1px solid var(--br-border);
+    border-radius: 14px; background: var(--br-bg);
+    box-shadow: 0 18px 40px #173B2C15;
+}
+
+.br-facts > div { display: flex; align-items: center; gap: 13px; padding: 13px 0; border-bottom: 1px solid var(--br-border); }
+
+.br-facts > div:last-child { border-bottom: 0; }
+
+.br-facts i { width: 25px; flex-shrink: 0; text-align: center; color: var(--br-green); font-size: 19px; }
+
+.br-facts small, .br-facts strong { display: block; }
+
+.br-facts small { font-size: 11px; color: var(--br-muted); font-weight: 400; }
+
+.br-facts strong { font-size: 15px; }
+
+
+/* ================= SECONDARY NAVIGATION ================= */
+
+.br-nav { background: var(--br-bg); border-bottom: 1px solid var(--br-border); padding: 13px 0; }
+
+.br-nav a {
+    color: var(--br-text); text-decoration: none;
+    font-size: 13px; padding: 4px 0; transition: color .25s;
+}
+
+.br-nav a:hover { color: var(--br-green); }
+
+
+/* ================= OVERVIEW ================= */
+
+.br-prose { border-left: 1px solid var(--br-border); padding-left: 28px; }
+
+.branch-page .br-lead { color: var(--br-text); font-size: 19px; font-weight: 600; }
+
+
+/* ================= EDUCATIONAL LEVELS ================= */
+
+.br-level {
+    position: relative; isolation: isolate; overflow: hidden;
+    display: flex; flex-direction: column; align-items: flex-start;
+    padding: 22px; border: 1px solid var(--br-border);
+    border-radius: 12px; background: var(--br-bg);
+    transition: transform .3s, border-color .3s, box-shadow .3s;
+}
+
+.br-level::before {
+    content: ""; position: absolute; top: -55px; right: -55px; z-index: -1;
+    width: 130px; height: 130px; border: 1px solid var(--br-border);
+    border-radius: 20px; transform: rotate(35deg);
+    box-shadow: 0 0 0 20px #19754609;
+}
+
+.br-level:hover { transform: translateY(-4px); border-color: var(--br-green); box-shadow: 0 12px 26px #173B2C12; }
+
+.br-level .br-icon { margin-bottom: 17px; }
+
+.br-level .br-link { margin-top: auto; }
+
+.br-range { font-size: 12px; color: var(--br-green); margin: 0 0 8px; }
+
+.br-level p { margin-bottom: 10px; }
+
+
+/* ================= ADMINISTRATION & SUPPORT ================= */
+
+.br-division {
+    display: flex; gap: 15px; align-items: flex-start;
+    padding: 17px 0; border-bottom: 1px solid var(--br-border);
+}
+
+.br-division:first-child { padding-top: 0; }
+
+.br-division:last-child { padding-bottom: 0; border-bottom: 0; }
+
+.br-division p { margin-bottom: 0; }
+
+.br-division .br-link { margin-top: 10px; }
+
+
+/* ================= FACILITIES ================= */
+
+.br-photo {
+    position: relative; isolation: isolate; overflow: hidden; min-height: 155px;
+    display: flex; align-items: flex-end; padding: 23px;
+    color: #FFF; background: #286448;
+    border-radius: 13px; border: 1px solid var(--br-border);
+}
+
+.br-photo::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(0deg, #0E2C20F0, #0E2C2030 100%), var(--photo, none) center/cover no-repeat;
+    transition: transform .55s;
+}
+
+.br-photo:hover::before { transform: scale(1.04); }
+
+.br-library { --photo: var(--library-photo, none); min-height: 326px; }
+
+.br-language { --photo: var(--language-photo, none); }
+
+.br-workshop { --photo: var(--workshop-photo, none); }
+
+.br-photo i { font-size: 22px; margin-bottom: 8px; }
+
+.br-photo h3 { font-size: 21px; }
+
+.br-photo p { color: #D3F3DE; font-size: 13px; margin: 0; }
+
+
+/* ================= STUDENT LIFE ================= */
+
+.br-life {
+    min-height: 280px; border-radius: 14px;
+    background: linear-gradient(130deg, #19754615, #123E2A25), var(--life-photo, none) center/cover no-repeat, #A6DFB5;
+    border: 1px solid var(--br-border);
+}
+
+.br-list li {
+    display: flex; align-items: center; gap: 12px;
+    padding: 12px 0; border-bottom: 1px solid var(--br-border); font-size: 14px;
+}
+
+.br-list li:last-child { border-bottom: 0; }
+
+.br-list i { color: var(--br-green); width: 20px; flex-shrink: 0; }
+
+
+/* ================= ACHIEVEMENTS ================= */
+
+.br-achievements {
+    position: relative; isolation: isolate; overflow: hidden;
+    padding: 32px; border-radius: 15px;
+    color: #FFF; background: linear-gradient(110deg, #123E2A, #197546);
+}
+
+.br-achievements::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background-image: linear-gradient(#FFFFFF15 1px, transparent 1px), linear-gradient(90deg, #FFFFFF15 1px, transparent 1px);
+    background-size: 48px 48px; mask-image: linear-gradient(90deg, transparent, #000);
+}
+
+.br-achievements .br-title { font-size: clamp(26px, 3.6vw, 41px); }
+
+.br-achievements .br-label, .br-achievements small { color: #D3F3DE; }
+
+.br-achievements article { border-top: 1px solid #D3F3DE50; padding-top: 17px; }
+
+.br-achievements small { display: block; font-size: 12px; margin-bottom: 7px; }
+
+.br-achievements p { color: #E1F2E6; }
+
+
+/* ================= ADMISSIONS ================= */
+
+.br-steps li {
+    display: flex; align-items: flex-start; gap: 16px;
+    padding: 17px 0; border-bottom: 1px solid var(--br-border);
+}
+
+.br-steps li:first-child { padding-top: 0; }
+
+.br-steps li:last-child { padding-bottom: 0; border-bottom: 0; }
+
+.br-steps li > span {
+    display: grid; place-items: center; width: 40px; height: 40px;
+    flex-shrink: 0; border: 1px solid var(--br-border); border-radius: 8px;
+    color: var(--br-green); background: var(--br-bg); font-size: 14px;
+}
+
+.br-steps p { margin-bottom: 0; }
+
+
+/* ================= DARK MODE ================= */
+
+.dark-mode .branch-page {
+    --br-bg: #0E2C20;
+    --br-soft: #143B2A;
+    --br-text: #F4FFF7;
+    --br-muted: #C2DECC;
+    --br-green: #A6DFB5;
+    --br-border: #A6DFB530;
+    --br-cover: linear-gradient(95deg, #0E2C20 12%, #143B2AF2 48%, #286345B0 100%);
+}
+
+.dark-mode .br-icon { background: #A6DFB515; }
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991.98px) {
+    .br-hero { padding: 35px 0 48px; }
+    .br-section { padding: 44px 0; }
+    .br-prose { border-left: 0; padding-left: calc(var(--bs-gutter-x) * .5); }
+    .br-facts { max-width: 600px; }
+    .br-library { min-height: 250px; }
+}
+
+@media (max-width: 575.98px) {
+    .br-hero { padding: 30px 0 38px; }
+    .br-hero h1 { font-size: clamp(36px, 10vw, 48px); letter-spacing: -1.5px; }
+    .br-hero p { font-size: 15px; }
+    .br-title { letter-spacing: -1px; }
+    .br-section { padding: 34px 0; }
+    .br-level, .br-achievements { padding: 20px; }
+    .br-life { min-height: 210px; }
+    .br-facts { padding: 8px 16px; }
+    .br-facts strong { font-size: 14px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .branch-page *, .branch-page *::before, .branch-page *::after {
+        transition: none !important; animation: none !important;
+    }
+}
