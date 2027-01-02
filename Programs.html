@@ -1,403 +1,857 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-     <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Awolia Relief &amp; Development Organization</title>
-   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <title>Our Programs | Awolia</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="./programs.css">
+    <link rel="stylesheet" href="programs.css">
 </head>
 
 <body id="top">
 
-      <nav class="navbar navbar-expand-md sticky-top py-3" aria-label="Main navigation">
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-md sticky-top py-3" aria-label="Main navigation">
+
         <div class="container-fluid px-3 px-xl-5">
+
             <div class="navbar-brand d-flex align-items-center gap-2">
-                <img class="brand-logo rounded-circle" src="./Assets/logo.jpg" alt="Awolia logo">
-                <span class="brand-name fw-bold">Awolia Relief &amp;<br> Development Organization</span>
+
+                <img class="brand-logo rounded-circle"
+                    src="Assets/logo.jpg" alt="Awolia logo">
+
+                <span class="brand-name fw-bold">
+                    Awolia Relief &amp;<br>
+                    Development Organization
+                </span>
+
             </div>
-            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+
+            <button class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navLinks"
+                aria-controls="navLinks"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <i class="fa-solid fa-bars"></i>
+
             </button>
+
             <div class="collapse navbar-collapse" id="navLinks">
+
                 <ul class="navbar-nav mx-auto gap-lg-1 gap-xl-3">
-                    <li class="nav-item"><a class="nav-link position-relative active fw-bold" href="./index.html" aria-current="page">Home</a></li>
-                    <li class="nav-item"><a class="nav-link position-relative fw-bold" href="./about.html">About</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle position-relative fw-bold" href="./index.html#institution" data-bs-toggle="dropdown" aria-expanded="false">Institutions</a>
-                        <ul class="dropdown-menu p-1 bg-light rounded">
-                            <li><a class="dropdown-item rounded" href="./institutions/education/education.html">Education</a></li>
-                            <li><a class="dropdown-item rounded" href="./institutions/healthcare/healthcare.html">Healthcare</a></li>
-                            <li><a class="dropdown-item rounded" href="./institutions/community/community.html">Community</a></li>
-                        </ul>
+
+                    <li class="nav-item">
+                        <a class="nav-link position-relative fw-bold" href="index.html">
+                            Home
+                        </a>
                     </li>
-                    <li class="nav-item"><a class="nav-link position-relative fw-bold" href="./Programs.html">Programs</a></li>
-                    <li class="nav-item"><a class="nav-link position-relative fw-bold" href="./news.html">News</a></li>
-                    <li class="nav-item"><a class="nav-link position-relative fw-bold" href="./contact.html">Contact</a></li>
+
+                    <li class="nav-item">
+                        <a class="nav-link position-relative fw-bold" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+
+                        <a class="nav-link dropdown-toggle position-relative fw-bold"
+                            href="index.html#institution"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Institutions
+                        </a>
+
+                        <ul class="dropdown-menu p-1 bg-light rounded">
+
+                            <li>
+                                <a class="dropdown-item rounded"
+                                    href="institutions/education/education.html">
+                                    Education
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item rounded"
+                                    href="institutions/healthcare/healthcare.html">
+                                    Healthcare
+                                </a>
+                            </li>
+
+                            <li>
+                                <a class="dropdown-item rounded"
+                                    href="institutions/community/community.html">
+                                    Community
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link position-relative active fw-bold"
+                            href="Programs.html" aria-current="page">
+                            Programs
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link position-relative fw-bold" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link position-relative fw-bold" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
                 </ul>
+
                 <div class="d-flex align-items-center gap-2">
-                    <button id="themeToggle" class="theme-btn d-grid align-items-center justify-content-center" type="button" aria-label="Toggle dark mode">
-                        <i class="fa-solid fa-moon" aria-hidden="true"></i>
+
+                    <button id="themeToggle"
+                        class="theme-btn d-grid align-items-center justify-content-center"
+                        type="button"
+                        aria-label="Toggle dark mode">
+
+                        <i class="fa-solid fa-moon"></i>
+
                     </button>
-                    <a href="./donate.html" class="btn btn-success position-relative px-2 px-lg-3 fw-bold">Donate</a>
+
+                    <a href="donate.html"
+                        class="btn btn-success position-relative px-2 px-lg-3 fw-bold">
+                        Donate
+                    </a>
+
                 </div>
+
             </div>
+
         </div>
+
     </nav>
-<main class="site-content programs-page">
 
-    <!-- Hero -->
-  <!-- Programs Hero -->
-<section class="site-page-hero">
-    <div class="container">
-        <div class="hero-program-content">
 
-            <span class="site-label">Our Programs</span>
+    <main class="site-content programs-page">
 
-            <h1>
-                Compassion in Action.<br>
-                <span>Change That Lasts.</span>
-            </h1>
+        <!-- HERO -->
 
-            <p class="mt-5 mb-5">Creating opportunities, restoring hope and strengthening communities through meaningful humanitarian and development initiatives.</p>
+        <section class="site-page-hero">
 
-            <a href="#education" class="site-action">
-                Explore Our Programs
-                <i class="fa-solid fa-arrow-down"></i>
-            </a>
+            <div class="container">
 
-        </div>
-    </div>
-</section>
-    <!-- Program Navigation -->
-    <div class="site-section-nav">
-        <div class="container d-flex flex-wrap gap-2">
-            <a href="#education">Education</a>
-            <a href="#healthcare">Healthcare</a>
-            <a href="#orphan">Orphan Care</a>
-            <a href="#relief">Humanitarian Relief</a>
-            <a href="#water">Clean Water</a>
-            <a href="#quran">Islamic Education</a>
-            <a href="#agriculture">Agriculture</a>
-            <a href="#welfare">Community Welfare</a>
-        </div>
-    </div>
+                <div class="row align-items-center g-5">
 
-    <!-- Education -->
-    <section class="site-section" id="education">
-        <div class="container">
-            <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
 
-                <div class="col-lg-6">
-                    <img src="Assets/education.jpg" class="program-img w-100" alt="Education">
-                </div>
+                        <span class="site-label">Our Programs</span>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Education for a Better Tomorrow</span>
-                    <h2 class="site-heading">Educational Development</h2>
+                        <h1>
+                            Creating Opportunities.<br>
+                            <span>Transforming Lives.</span>
+                        </h1>
 
-                    <p>Education has been at the heart of Awolia's mission since its establishment. Through its educational institutions, Awolia provides opportunities for academic learning, personal development and the acquisition of knowledge from kindergarten to higher education.</p>
+                        <p>
+                            Through education, healthcare, humanitarian relief
+                            and sustainable development, Awolia works to
+                            strengthen communities, address essential needs
+                            and create opportunities for a better future.
+                        </p>
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Children, young people and students pursuing academic and higher education.</p>
+                        <a href="#education" class="site-action mt-4">
+                            Explore Our Programs
+                        </a>
 
-                    <h5 class="mt-4">Areas of Focus</h5>
-                    <ul>
-                        <li>Kindergarten and elementary education</li>
-                        <li>Secondary and preparatory education</li>
-                        <li>Higher education</li>
-                        <li>Academic and Islamic learning</li>
-                    </ul>
+                    </div>
 
-                    <a href="institutions/education/education.html" class="site-action mt-3">Explore Our Institutions</a>
+                    <div class="col-lg-6">
+
+                        <div class="program-hero-image">
+
+                            <img src="Assets/news1.jpg"
+                                alt="Awolia community programs">
+
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
-        </div>
-    </section>
 
-    <!-- Healthcare -->
-    <section class="site-section site-tint" id="healthcare">
-        <div class="container">
-            <div class="row align-items-center g-5">
+        </section>
 
-                <div class="col-lg-6 order-lg-2">
-                    <img src="Assets/healthcare.jpg" class="program-img w-100" alt="Healthcare">
-                </div>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Care with Compassion</span>
-                    <h2 class="site-heading">Healthcare Services</h2>
+        <!-- PROGRAM NAVIGATION -->
 
-                    <p>Awolia recognizes healthcare as an essential foundation for community well-being. Its documented health facilities contribute to improving access to medical services and addressing the healthcare needs of communities.</p>
+        <nav class="site-section-nav" aria-label="Program sections">
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Individuals and families requiring essential healthcare services.</p>
+            <div class="container d-flex flex-wrap gap-2">
 
-                    <h5 class="mt-4">Areas of Focus</h5>
-                    <ul>
-                        <li>Access to essential healthcare</li>
-                        <li>Awolia Health Center</li>
-                        <li>Community clinic services</li>
-                        <li>Community health and well-being</li>
-                    </ul>
+                <a href="#education">Education</a>
+                <a href="#healthcare">Healthcare</a>
+                <a href="#orphan">Orphan Care</a>
+                <a href="#relief">Humanitarian Relief</a>
+                <a href="#water">Clean Water</a>
+                <a href="#quran">Islamic Education</a>
+                <a href="#agriculture">Agriculture</a>
+                <a href="#welfare">Community Welfare</a>
 
-                    <a href="institutions/healthcare/healthcare.html" class="site-action mt-3">Explore Healthcare</a>
+            </div>
+
+        </nav>
+
+
+        <!-- EDUCATION -->
+
+        <section class="site-section" id="education">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+
+                        <img src="Assets/education.jpg"
+                            class="program-img w-100"
+                            alt="Education" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">
+                            Education for a Better Tomorrow
+                        </span>
+
+                        <h2 class="site-heading">
+                            Educational Development
+                        </h2>
+
+                        <p>
+                            Education has been at the heart of Awolia's
+                            mission since its establishment. Through its
+                            educational institutions, Awolia provides
+                            opportunities for academic learning, personal
+                            development and the acquisition of knowledge
+                            from kindergarten to higher education.
+                        </p>
+
+                        <h5 class="mt-4">Who It Helps</h5>
+
+                        <p>
+                            Children, young people and students pursuing
+                            academic and higher education.
+                        </p>
+
+                        <h5 class="mt-4">Areas of Focus</h5>
+
+                        <ul>
+                            <li>Kindergarten and elementary education</li>
+                            <li>Secondary and preparatory education</li>
+                            <li>Higher education</li>
+                            <li>Academic and Islamic learning</li>
+                        </ul>
+
+                        <a href="institutions/education/education.html"
+                            class="site-action mt-3">
+                            Explore Our Institutions
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
-        </div>
-    </section>
 
-    <!-- Orphan Care -->
-    <section class="site-section" id="orphan">
-        <div class="container">
-            <div class="row align-items-center g-5">
+        </section>
 
-                <div class="col-lg-6">
-                    <img src="Assets/orphan-care.jpg" class="program-img w-100" alt="Orphan care">
-                </div>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Every Child Deserves a Future</span>
-                    <h2 class="site-heading">Orphan Care & Support</h2>
+        <!-- HEALTHCARE -->
 
-                    <p>Awolia is committed to supporting children without parental care through education and institutional support. The organization seeks to provide opportunities for children to grow, develop their abilities and work towards a brighter future.</p>
+        <section class="site-section site-tint" id="healthcare">
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Orphaned children and children requiring institutional support.</p>
+            <div class="container">
 
-                    <h5 class="mt-4">Areas of Support</h5>
-                    <ul>
-                        <li>Institutional child care</li>
-                        <li>Educational opportunities</li>
-                        <li>Child welfare and development</li>
-                        <li>Woliso Children's Village initiative</li>
-                    </ul>
+                <div class="row align-items-center g-5">
 
-                    <a href="contact.html" class="site-action mt-3">Support This Program</a>
-                </div>
+                    <div class="col-lg-6 order-lg-2">
 
-            </div>
-        </div>
-    </section>
+                        <img src="Assets/healthcare.jpg"
+                            class="program-img w-100"
+                            alt="Healthcare" loading="lazy">
 
-    <!-- Humanitarian Relief -->
-    <section class="site-section site-tint" id="relief">
-        <div class="container">
-            <div class="row align-items-center g-5">
+                    </div>
 
-                <div class="col-lg-6 order-lg-2">
-                    <img src="Assets/relief.jpg" class="program-img w-100" alt="Humanitarian relief">
-                </div>
+                    <div class="col-lg-6">
 
-                <div class="col-lg-6">
-                    <span class="site-label">Compassion in Action</span>
-                    <h2 class="site-heading">Humanitarian Relief</h2>
+                        <span class="site-label">Care with Compassion</span>
 
-                    <p>Awolia's humanitarian relief activities focus on assisting communities affected by natural and human-made disasters. Through its relief mission, the organization aims to address urgent needs, reduce hardship and contribute to community recovery.</p>
+                        <h2 class="site-heading">Healthcare Services</h2>
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Individuals, families and communities experiencing emergencies or humanitarian hardship.</p>
+                        <p>
+                            Awolia recognizes healthcare as an essential
+                            foundation for community well-being. Its
+                            documented health facilities contribute to
+                            improving access to medical services and
+                            addressing the healthcare needs of communities.
+                        </p>
 
-                    <h5 class="mt-4">Areas of Support</h5>
-                    <ul>
-                        <li>Humanitarian assistance</li>
-                        <li>Disaster response</li>
-                        <li>Support for vulnerable communities</li>
-                        <li>Community recovery</li>
-                    </ul>
+                        <h5 class="mt-4">Who It Helps</h5>
 
-                    <a href="contact.html" class="site-action mt-3">Support This Program</a>
+                        <p>
+                            Individuals and families requiring essential
+                            healthcare services.
+                        </p>
+
+                        <h5 class="mt-4">Areas of Focus</h5>
+
+                        <ul>
+                            <li>Access to essential healthcare</li>
+                            <li>Awolia Health Center</li>
+                            <li>Community clinic services</li>
+                            <li>Community health and well-being</li>
+                        </ul>
+
+                        <a href="institutions/healthcare/healthcare.html"
+                            class="site-action mt-3">
+                            Explore Healthcare
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
-        </div>
-    </section>
 
-    <!-- Clean Water -->
-    <section class="site-section" id="water">
-        <div class="container">
-            <div class="row align-items-center g-5">
+        </section>
 
-                <div class="col-lg-6">
-                    <img src="Assets/water.jpg" class="program-img w-100" alt="Clean water">
-                </div>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Water for Life</span>
-                    <h2 class="site-heading">Clean Water Access</h2>
+        <!-- ORPHAN CARE -->
 
-                    <p>Clean drinking water is fundamental to human dignity and community well-being. Awolia's documented relief activities include providing free, clean drinking water as part of its efforts to address essential community needs.</p>
+        <section class="site-section" id="orphan">
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Community members requiring access to safe drinking water.</p>
+            <div class="container">
 
-                    <h5 class="mt-4">Program Objectives</h5>
-                    <ul>
-                        <li>Provision of free drinking water</li>
-                        <li>Improving community well-being</li>
-                        <li>Addressing essential human needs</li>
-                    </ul>
+                <div class="row align-items-center g-5">
 
-                    <a href="contact.html" class="site-action mt-3">Support This Program</a>
-                </div>
+                    <div class="col-lg-6">
 
-            </div>
-        </div>
-    </section>
+                        <img src="Assets/orphan-care.jpg"
+                            class="program-img w-100"
+                            alt="Orphan care" loading="lazy">
 
-    <!-- Islamic Education -->
-    <section class="site-section site-tint" id="quran">
-        <div class="container">
-            <div class="row align-items-center g-5">
+                    </div>
 
-                <div class="col-lg-6 order-lg-2">
-                    <img src="Assets/quran.jpg" class="program-img w-100" alt="Quran education">
-                </div>
+                    <div class="col-lg-6">
 
-                <div class="col-lg-6">
-                    <span class="site-label">Knowledge, Faith & Character</span>
-                    <h2 class="site-heading">Quran & Islamic Education</h2>
+                        <span class="site-label">
+                            Every Child Deserves a Future
+                        </span>
 
-                    <p>Awolia's Islamic educational mission is rooted in its long-standing religious and academic heritage. Through Quran memorization and Islamic learning, the organization aims to strengthen religious knowledge, moral character and social responsibility.</p>
+                        <h2 class="site-heading">
+                            Orphan Care &amp; Support
+                        </h2>
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Students and community members pursuing Quranic and Islamic knowledge.</p>
+                        <p>
+                            Awolia is committed to supporting children
+                            without parental care through education and
+                            institutional support. The organization seeks
+                            to provide opportunities for children to grow,
+                            develop their abilities and work towards a
+                            brighter future.
+                        </p>
 
-                    <h5 class="mt-4">Areas of Focus</h5>
-                    <ul>
-                        <li>Quran memorization</li>
-                        <li>Islamic education</li>
-                        <li>Religious knowledge</li>
-                        <li>Moral and spiritual development</li>
-                    </ul>
+                        <h5 class="mt-4">Who It Helps</h5>
 
-                    <a href="contact.html" class="site-action mt-3">Learn More</a>
-                </div>
+                        <p>
+                            Orphaned children and children requiring
+                            institutional support.
+                        </p>
 
-            </div>
-        </div>
-    </section>
+                        <h5 class="mt-4">Areas of Support</h5>
 
-    <!-- Agriculture -->
-    <section class="site-section" id="agriculture">
-        <div class="container">
-            <div class="row align-items-center g-5">
+                        <ul>
+                            <li>Institutional child care</li>
+                            <li>Educational opportunities</li>
+                            <li>Child welfare and development</li>
+                            <li>Woliso Children's Village initiative</li>
+                        </ul>
 
-                <div class="col-lg-6">
-                    <img src="Assets/agriculture.jpg" class="program-img w-100" alt="Agricultural development">
-                </div>
+                        <a href="contact.html" class="site-action mt-3">
+                            Support This Program
+                        </a>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Growing a Sustainable Future</span>
-                    <h2 class="site-heading">Agricultural Development</h2>
+                    </div>
 
-                    <p>Agricultural development forms part of Awolia's Woliso Children's Village project in the Oromia region. The project integrates farming activities with education and healthcare, reflecting a broader approach to community development.</p>
-
-                    <h5 class="mt-4">Project Location</h5>
-                    <p>Woliso, Oromia Regional State, Ethiopia.</p>
-
-                    <h5 class="mt-4">Project Components</h5>
-                    <ul>
-                        <li>Farming and agricultural activities</li>
-                        <li>Elementary education</li>
-                        <li>Clinic services</li>
-                        <li>Integrated community development</li>
-                    </ul>
-
-                    <a href="contact.html" class="site-action mt-3">Learn More</a>
                 </div>
 
             </div>
-        </div>
-    </section>
 
-    <!-- Community Welfare -->
-    <section class="site-section site-tint" id="welfare">
-        <div class="container">
-            <div class="row align-items-center g-5">
+        </section>
 
-                <div class="col-lg-6 order-lg-2">
-                    <img src="Assets/welfare.jpg" class="program-img w-100" alt="Community welfare">
-                </div>
 
-                <div class="col-lg-6">
-                    <span class="site-label">Serving with Dignity</span>
-                    <h2 class="site-heading">Community Welfare</h2>
+        <!-- HUMANITARIAN RELIEF -->
 
-                    <p>Awolia's community welfare activities are guided by compassion, social responsibility and respect for human dignity. Its documented services include funeral preparation and burial assistance, providing essential support to families during difficult moments.</p>
+        <section class="site-section site-tint" id="relief">
 
-                    <h5 class="mt-4">Who It Helps</h5>
-                    <p>Families and community members requiring essential social services.</p>
+            <div class="container">
 
-                    <h5 class="mt-4">Areas of Support</h5>
-                    <ul>
-                        <li>Funeral preparation services</li>
-                        <li>Burial assistance</li>
-                        <li>Community welfare services</li>
-                    </ul>
-                    <a href="contact.html" class="site-action mt-3">Contact Us</a>
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6 order-lg-2">
+
+                        <img src="Assets/relief.jpg"
+                            class="program-img w-100"
+                            alt="Humanitarian relief" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">Compassion in Action</span>
+
+                        <h2 class="site-heading">Humanitarian Relief</h2>
+
+                        <p>
+                            Awolia's humanitarian relief activities focus
+                            on assisting communities affected by natural
+                            and human-made disasters. Through its relief
+                            mission, the organization aims to address
+                            urgent needs, reduce hardship and contribute
+                            to community recovery.
+                        </p>
+
+                        <h5 class="mt-4">Who It Helps</h5>
+
+                        <p>
+                            Individuals, families and communities experiencing
+                            emergencies or humanitarian hardship.
+                        </p>
+
+                        <h5 class="mt-4">Areas of Support</h5>
+
+                        <ul>
+                            <li>Humanitarian assistance</li>
+                            <li>Disaster response</li>
+                            <li>Support for vulnerable communities</li>
+                            <li>Community recovery</li>
+                        </ul>
+
+                        <a href="contact.html" class="site-action mt-3">
+                            Support This Program
+                        </a>
+
+                    </div>
+
                 </div>
 
             </div>
-        </div>
-    </section>
 
-</main>
-    <!-- Footer -->
-   <footer class="site-footer">
+        </section>
+
+
+        <!-- CLEAN WATER -->
+
+        <section class="site-section" id="water">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+
+                        <img src="Assets/water.jpg"
+                            class="program-img w-100"
+                            alt="Clean water" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">Water for Life</span>
+
+                        <h2 class="site-heading">Clean Water Access</h2>
+
+                        <p>
+                            Clean drinking water is fundamental to human
+                            dignity and community well-being. Awolia's
+                            documented relief activities include providing
+                            free, clean drinking water as part of its efforts
+                            to address essential community needs.
+                        </p>
+
+                        <h5 class="mt-4">Who It Helps</h5>
+
+                        <p>
+                            Community members requiring access to safe
+                            drinking water.
+                        </p>
+
+                        <h5 class="mt-4">Program Objectives</h5>
+
+                        <ul>
+                            <li>Provision of free drinking water</li>
+                            <li>Improving community well-being</li>
+                            <li>Addressing essential human needs</li>
+                        </ul>
+
+                        <a href="contact.html" class="site-action mt-3">
+                            Support This Program
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ISLAMIC EDUCATION -->
+
+        <section class="site-section site-tint" id="quran">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6 order-lg-2">
+
+                        <img src="Assets/quran.jpg"
+                            class="program-img w-100"
+                            alt="Quran education" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">
+                            Knowledge, Faith &amp; Character
+                        </span>
+
+                        <h2 class="site-heading">
+                            Quran &amp; Islamic Education
+                        </h2>
+
+                        <p>
+                            Awolia's Islamic educational mission is rooted
+                            in its long-standing religious and academic
+                            heritage. Through Quran memorization and
+                            Islamic learning, the organization aims to
+                            strengthen religious knowledge, moral character
+                            and social responsibility.
+                        </p>
+
+                        <h5 class="mt-4">Who It Helps</h5>
+
+                        <p>
+                            Students and community members pursuing
+                            Quranic and Islamic knowledge.
+                        </p>
+
+                        <h5 class="mt-4">Areas of Focus</h5>
+
+                        <ul>
+                            <li>Quran memorization</li>
+                            <li>Islamic education</li>
+                            <li>Religious knowledge</li>
+                            <li>Moral and spiritual development</li>
+                        </ul>
+
+                        <a href="contact.html" class="site-action mt-3">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- AGRICULTURE -->
+
+        <section class="site-section" id="agriculture">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6">
+
+                        <img src="Assets/agriculture.jpg"
+                            class="program-img w-100"
+                            alt="Agricultural development" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">
+                            Growing a Sustainable Future
+                        </span>
+
+                        <h2 class="site-heading">
+                            Agricultural Development
+                        </h2>
+
+                        <p>
+                            Agricultural development forms part of Awolia's
+                            Woliso Children's Village project in the Oromia
+                            region. The project integrates farming activities
+                            with education and healthcare, reflecting a
+                            broader approach to community development.
+                        </p>
+
+                        <h5 class="mt-4">Project Location</h5>
+
+                        <p>Woliso, Oromia Regional State, Ethiopia.</p>
+
+                        <h5 class="mt-4">Project Components</h5>
+
+                        <ul>
+                            <li>Farming and agricultural activities</li>
+                            <li>Elementary education</li>
+                            <li>Clinic services</li>
+                            <li>Integrated community development</li>
+                        </ul>
+
+                        <a href="contact.html" class="site-action mt-3">
+                            Learn More
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- COMMUNITY WELFARE -->
+
+        <section class="site-section site-tint" id="welfare">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-lg-6 order-lg-2">
+
+                        <img src="Assets/welfare.jpg"
+                            class="program-img w-100"
+                            alt="Community welfare" loading="lazy">
+
+                    </div>
+
+                    <div class="col-lg-6">
+
+                        <span class="site-label">Serving with Dignity</span>
+
+                        <h2 class="site-heading">Community Welfare</h2>
+
+                        <p>
+                            Awolia's community welfare activities are guided
+                            by compassion, social responsibility and respect
+                            for human dignity. Its documented services include
+                            funeral preparation and burial assistance,
+                            providing essential support to families during
+                            difficult moments.
+                        </p>
+
+                        <h5 class="mt-4">Who It Helps</h5>
+
+                        <p>
+                            Families and community members requiring
+                            essential social services.
+                        </p>
+
+                        <h5 class="mt-4">Areas of Support</h5>
+
+                        <ul>
+                            <li>Funeral preparation services</li>
+                            <li>Burial assistance</li>
+                            <li>Community welfare services</li>
+                        </ul>
+
+                        <a href="contact.html" class="site-action mt-3">
+                            Contact Us
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
         <div class="container pt-5">
+
             <div class="row g-4 pb-4">
+
                 <div class="col-lg-4 col-md-6">
+
                     <div class="d-flex align-items-center gap-3 mb-3">
-                        <img src="./Assets/logo.jpg" class="footer-logo rounded-circle" alt="Awolia logo">
-                        <h5 class="footer-brand mb-0">Awolia Relief &amp;<br>Development Organization</h5>
+
+                        <img src="Assets/logo.jpg"
+                            class="footer-logo rounded-circle"
+                            alt="Awolia logo">
+
+                        <h5 class="footer-brand mb-0">
+                            Awolia Relief &amp;<br>
+                            Development Organization
+                        </h5>
+
                     </div>
-                    <p class="footer-description">Empowering individuals and transforming communities through education, healthcare and sustainable development.</p>
+
+                    <p class="footer-description">
+                        Empowering individuals and transforming communities
+                        through education, healthcare and sustainable
+                        development.
+                    </p>
+
                 </div>
+
+
                 <div class="col-lg-2 col-6">
+
                     <h6 class="footer-title">Quick Links</h6>
+
                     <ul class="footer-links list-unstyled">
-                        <li><a href="index.html#home">Home</a></li>
+
+                        <li><a href="index.html">Home</a></li>
                         <li><a href="about.html">About Us</a></li>
-                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="Programs.html">Programs</a></li>
                         <li><a href="news.html">News</a></li>
-                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+
                     </ul>
+
                 </div>
+
+
                 <div class="col-lg-3 col-6">
+
                     <h6 class="footer-title">Our Institutions</h6>
+
                     <ul class="footer-links list-unstyled">
-                        <li><a href="education.html">Education</a></li>
-                        <li><a href="healthcare.html">Healthcare</a></li>
-                        <li><a href="community.html">Community Development</a></li>
+
+                        <li>
+                            <a href="institutions/education/education.html">
+                                Education
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="institutions/healthcare/healthcare.html">
+                                Healthcare
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="institutions/community/community.html">
+                                Community Development
+                            </a>
+                        </li>
+
                     </ul>
+
                 </div>
+
+
                 <div class="col-lg-3 col-md-6">
+
                     <h6 class="footer-title">Stay Connected</h6>
-                    <p class="footer-description">Follow our latest activities and updates.</p>
+
+                    <p class="footer-description">
+                        Follow our latest activities and updates.
+                    </p>
+
                     <div class="d-flex flex-wrap gap-2 mb-3">
-                        <a href="#" class="footer-social" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-                        <a href="#" class="footer-social" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-                        <a href="#" class="footer-social" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
-                        <a href="#" class="footer-social" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+
+                        <a href="#" class="footer-social" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#" class="footer-social" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#" class="footer-social" aria-label="Telegram">
+                            <i class="fa-brands fa-telegram"></i>
+                        </a>
+
+                        <a href="#" class="footer-social" aria-label="YouTube">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
                     </div>
-                    <a href="index.html#contact" class="footer-btn">Get in touch <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+
+                    <a href="contact.html" class="footer-btn">
+
+                        Get in touch
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
                 </div>
+
             </div>
+
+
             <div class="footer-bottom d-flex justify-content-between align-items-center flex-wrap gap-3 py-3">
-                <p class="mb-0">&copy; 2026 Awolia Relief &amp; Development Organization. All rights reserved.</p>
-                <a href="#top" class="footer-top" aria-label="Back to top">Back to top <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+
+                <p class="mb-0">
+                    &copy; 2026 Awolia Relief &amp; Development Organization.
+                    All rights reserved.
+                </p>
+
+                <a href="#top" class="footer-top" aria-label="Back to top">
+
+                    Back to top
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                </a>
+
             </div>
+
         </div>
+
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
 
     <script src="main.js"></script>
 
 </body>
+
 </html>
